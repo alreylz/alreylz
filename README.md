@@ -104,8 +104,8 @@
 
 
  <img src="https://github.com/user-attachments/assets/0f587947-0cfa-49b1-82b4-cf89be69b742"  width="140px" height="auto" /> <br/>
-  <h3>  Mundo Justo - User and facilty management</h3>
- <a href="https://www.mundojusto.org/">Mundo Justo</a> is an ONG focused on providing help to homeless people, which goes from facilitaing them a shower or a place to sleep at night, to legal and psychological support. <br/>
+  <h3>   Justo - User and facilty management</h3>
+ <a href="https://www.justo.org/"> Justo</a> is an ONG focused on providing help to homeless people, which goes from facilitaing them a shower or a place to sleep at night, to legal and psychological support. <br/>
  <br/>
 
 </div>
@@ -114,22 +114,22 @@
 <table align="center">
   <tr>
     <td align="center">
-      <img src="https://github.com/user-attachments/assets/9091f270-019b-453a-a027-ca64c1f3385a" width="80%" alt="Mundo justo demo global" />
+      <img src="https://github.com/user-attachments/assets/9091f270-019b-453a-a027-ca64c1f3385a" width="80%" alt=" justo demo global" />
     </td>
     <td align="center">
-      <img src="./.showcase/mundo_justo/DemoGestiónFotoDePerfil-optimized.gif" width="80%" alt="Gestión de fotos en la aplicación" />
+      <img src="./.showcase/_justo/DemoGestiónFotoDePerfil-optimized.gif" width="80%" alt="Gestión de fotos en la aplicación" />
     </td>
   </tr>
   <tr>
-    <td align="center"><b>Mundo justo deployed version</b></td>
+    <td align="center"><b> justo deployed version</b></td>
     <td align="center">🖼️ <b>Picture management</b></td>
   </tr>
   <tr>
     <td align="center">
-      <img src="./.showcase/mundo_justo/ImprovedSearch-optimized.gif" width="90%" alt="User search" />
+      <img src="./.showcase/_justo/ImprovedSearch-optimized.gif" width="90%" alt="User search" />
     </td>
     <td align="center">
-      <img src="./.showcase/mundo_justo/SearchUsoInstalaciones-optimized.gif" width="90%" alt="Search search uso instalaciones" />
+      <img src="./.showcase/_justo/SearchUsoInstalaciones-optimized.gif" width="90%" alt="Search search uso instalaciones" />
     </td>
   </tr>
   <tr>
@@ -138,7 +138,7 @@
   </tr>
   <tr>
     <td align="center" colspan="2">
-      <img src="./.showcase/mundo_justo/flujo-alta-optimized.gif" width="300px" height="auto" alt="Flujo alta" />
+      <img src="./.showcase/_justo/flujo-alta-optimized.gif" width="300px" height="auto" alt="Flujo alta" />
     </td>
   </tr>
   <tr>
@@ -177,6 +177,76 @@
 
 <hr/>
 <br/>
+
+
+<br/>
+
+<div align="center" >
+
+   <img src="./.showcase/rius/App.logo.png"  width="100px" height="auto" /> <br/>
+ 
+  <h3>  Romancero interactivo de Luis Rius</h3>
+  <br/>
+This project aimed to preserve, promote, and highlight a part of Tarancón’s cultural and folkloric heritage.
+
+
+ <br/>
+If there is one thing that makes my father, Antonio—the “singer” of this poetry collection—happy, it is singing. With patience and enthusiasm, he gradually gave voice to these poems, which now come to life through my work on this website. I have tried to adapt its design with the utmost respect for the original book.
+
+<table>
+
+  <tr>
+    <td align="center" colspan="2">
+      <img src="./.showcase/rius/demo.gif" width="600px" height="auto" alt="Página de poema" />
+    </td>
+  </tr>
+ <tr>
+   <td align="center" >
+    Demo
+    </td>
+</tr>
+
+   <tr>
+    <td align="center" colspan="2">
+      <img src="./.showcase/rius/responsive.png" width="400px" height="auto" alt="Página de poema" />
+    </td>
+   
+  </tr>
+  <tr>
+   <td align="center" >
+    Responsive design
+    </td>
+</tr>
+</table>
+
+
+ <br/>
+
+
+
+
+<p align="center">
+  <img src="https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white" alt="React Router" />
+  <img src="https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
+  <img src="https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
+</p>
+
+
+</p>
+
+
+
+
+<hr/>
+<br/>
+
+
+
+
+
 
 
 <div align="center" >
