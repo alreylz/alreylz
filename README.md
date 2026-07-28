@@ -105,7 +105,7 @@
 
  <img src="https://github.com/user-attachments/assets/0f587947-0cfa-49b1-82b4-cf89be69b742"  width="140px" height="auto" /> <br/>
   <h3>   Justo - User and facilty management</h3>
- <a href="https://www.justo.org/"> Justo</a> is an ONG focused on providing help to homeless people, which goes from facilitaing them a shower or a place to sleep at night, to legal and psychological support. <br/>
+ <a href="https://www.justo.org/">Mundo Justo</a> is an NGO focused on providing help to homeless people, which goes from facilitaing them a shower or a place to sleep at night, to legal and psychological support. <br/>
  <br/>
 
 </div>
@@ -192,6 +192,8 @@ This project aimed to preserve, promote, and highlight a part of Tarancón’s c
 
  <br/>
 If there is one thing that makes my father, Antonio—the “singer” of this poetry collection—happy, it is singing. With patience and enthusiasm, he gradually gave voice to these poems, which now come to life through my work on this website. I have tried to adapt its design with the utmost respect for the original book.
+
+ <br/>
 
 <table>
 
