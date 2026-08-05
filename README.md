@@ -75,7 +75,7 @@
   <h3>   InMap - Indoors Signal Mapper Suite 
   </h3>
   <p> <b>InMap</b> is a Software tool for indoors heatmapping that provides quality results at an affordable price, for arquitects, indoors planners and signal repeaters.</p>
-  <img src="https://espaciosoa.com/products/InMap/heroImage.png" width="90%" />
+  <img src="./.showcase/inmap/inmap.png" width="90%" />
  <h4>Full suite developed (completely on my own) during my internship at <a href="https://espaciosoa.com/">Espaciosoa </a></h4>
 
 </div>
@@ -186,9 +186,10 @@
    <img src="./.showcase/rius/App.logo.png"  width="100px" height="auto" /> <br/>
  
   <h3>  Romancero interactivo de Luis Rius</h3>
+  <a href="https://rius.alejandro-rey.me"> Ir a sitio web (despliegue con Cloudflare tunnels) </a>
   <br/>
 This project aimed to preserve, promote, and highlight a part of Tarancón’s cultural and folkloric heritage.
-
+  
 
  <br/>
 If there is one thing that makes my father, Antonio—the “singer” of this poetry collection—happy, it is singing. With patience and enthusiasm, he gradually gave voice to these poems, which now come to life through my work on this website. I have tried to adapt its design with the utmost respect for the original book.
