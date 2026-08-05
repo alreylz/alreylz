@@ -104,8 +104,8 @@
 
 
  <img src="https://github.com/user-attachments/assets/0f587947-0cfa-49b1-82b4-cf89be69b742"  width="140px" height="auto" /> <br/>
-  <h3>   Justo - User and facilty management</h3>
- <a href="https://www.justo.org/">Mundo Justo</a> is an NGO focused on providing help to homeless people, which goes from facilitaing them a shower or a place to sleep at night, to legal and psychological support. <br/>
+  <h3>Mundo Justo - User and facilty management</h3>
+ <a href="https://www.mundojusto.org/">Mundo Justo</a> is an NGO focused on providing help to homeless people, which goes from facilitaing them a shower or a place to sleep at night, to legal and psychological support. <br/>
  <br/>
 
 </div>
@@ -117,28 +117,28 @@
       <img src="https://github.com/user-attachments/assets/9091f270-019b-453a-a027-ca64c1f3385a" width="80%" alt=" justo demo global" />
     </td>
     <td align="center">
-      <img src="./.showcase/_justo/DemoGestiónFotoDePerfil-optimized.gif" width="80%" alt="Gestión de fotos en la aplicación" />
+      <img src="./.showcase/mundo_justo/DemoGestiónFotoDePerfil-optimized.gif" width="80%" alt="Gestión de fotos en la aplicación" />
     </td>
   </tr>
   <tr>
-    <td align="center"><b> justo deployed version</b></td>
+    <td align="center"><b>Mundo Justo deployed version</b></td>
     <td align="center">🖼️ <b>Picture management</b></td>
   </tr>
   <tr>
     <td align="center">
-      <img src="./.showcase/_justo/ImprovedSearch-optimized.gif" width="90%" alt="User search" />
+      <img src="./.showcase/mundo_justo/ImprovedSearch-optimized.gif" width="90%" alt="User search" />
     </td>
     <td align="center">
-      <img src="./.showcase/_justo/SearchUsoInstalaciones-optimized.gif" width="90%" alt="Search search uso instalaciones" />
+      <img src="./.showcase/mundo_justo/SearchUsoInstalaciones-optimized.gif" width="90%" alt="Search search uso instalaciones" />
     </td>
   </tr>
   <tr>
     <td align="center">🔍 <b>Search of users</b></td>
-    <td align="center">🔍 <b>ONG Facilities search</b></td>
+    <td align="center">🔍 <b>NGO Facilities search</b></td>
   </tr>
   <tr>
     <td align="center" colspan="2">
-      <img src="./.showcase/_justo/flujo-alta-optimized.gif" width="300px" height="auto" alt="Flujo alta" />
+      <img src="./.showcase/mundo_justo/flujo-alta-optimized.gif" width="300px" height="auto" alt="Flujo alta" />
     </td>
   </tr>
   <tr>
@@ -154,7 +154,7 @@
 <p align="center">
  I developed this user management application to optimize their processes and keep track of the use of their facilities and resources.
  Developed fully in Typescript and with native CSS styles, no libraries, 
- I engineered the whole thing, and coded both frontend and backend APIS to handle a variety of use cases, such as single users or families, implementing advanced search capabilities and 3 types of users (ONG attendees, volunteers and administrators). I also handled all the detail of the delivery of this project, from DNS configuration to <b>database migration and conversion from their legacy system (Excel sheets)</b> to the MongoDB model I designed.
+ I engineered the whole thing, and coded both frontend and backend APIS to handle a variety of use cases, such as single users or families, implementing advanced search capabilities and 3 types of users (NGO attendees, volunteers and administrators). I also handled all the detail of the delivery of this project, from DNS configuration to <b>database migration and conversion from their legacy system (Excel sheets)</b> to the MongoDB model I designed.
  
  <br/>
  <br/> 
@@ -186,13 +186,15 @@
    <img src="./.showcase/rius/App.logo.png"  width="100px" height="auto" /> <br/>
  
   <h3>  Romancero interactivo de Luis Rius</h3>
-  <a href="https://rius.alejandro-rey.me"> Ir a sitio web (despliegue con Cloudflare tunnels) </a>
   <br/>
 This project aimed to preserve, promote, and highlight a part of Tarancón’s cultural and folkloric heritage.
   
 
  <br/>
 If there is one thing that makes my father, Antonio—the “singer” of this poetry collection—happy, it is singing. With patience and enthusiasm, he gradually gave voice to these poems, which now come to life through my work on this website. I have tried to adapt its design with the utmost respect for the original book.
+ <br/>
+
+  <a href="https://rius.alejandro-rey.me"> Ir a sitio web </a>
 
  <br/>
 
