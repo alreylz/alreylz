@@ -1,6 +1,6 @@
 
 
-<h1 align="center"> Alejandro Rey López  <img src="https://github.com/user-attachments/assets/560e5b84-49de-4998-8068-d18f4382c78e" height="35px" width="auto"/>
+<h1 align="center"> Alejandro Rey López, Ph.D.  <img src="https://github.com/user-attachments/assets/560e5b84-49de-4998-8068-d18f4382c78e" height="35px" width="auto"/>
 </h1> 
 
 
@@ -22,7 +22,7 @@
   During the last bit of my doctoral period, I worked at <a href="https://espaciosoa.com/">Espaciosoa</a> as a Fullstack web developer, and have done several solo professional development work regarding web and mobile-AR development during this period. 
   I am also the designer and developer of <b>CHIC-Farmlab</b> (a serious game created in the context of the <a href="https://chicproject.eu/">CHIC.eu project</a>). 
  </p>
- <p align="center">💞️ I am open to work opportunities in research and/or development. I am specially interested on data visualization in both virtual and web environments and/or empirical mixed-methods HCI Research on these topics, with an emphasis on AI, sustainable development and visualization for social good. </p>
+ <p align="center">💞️ I am <b>open to work opportunities in research and/or development</b>. I am specially interested on data visualization in both virtual and web environments and/or empirical mixed-methods HCI Research on these topics, with an emphasis on AI, sustainable development and visualization for social good. </p>
 <p align="center"> 📫 <b>How to reach me:</b> <br/><a href="mailto:alreylop@gmail.com">alreylop@gmail.com</a>  (main) <br/> or visit my website 🌐<a href="https://alejandro-rey.me"> alejandro-rey.me</a> for further details  </p>
 <p align="center">   </p>
 
