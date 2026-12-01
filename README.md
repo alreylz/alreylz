@@ -10,18 +10,21 @@
  <img src="https://github.com/user-attachments/assets/e5dfe348-144f-4f2c-9558-a8676565bb2a" width="auto" height="200"/>
 </p>
 <p align="center">
- <img src="./.showcase/me/me.png" width="auto" height="200px" width="auto"/>
+ <img src="./.showcase/me/me.png" width="auto" height="200" width="auto"/>
 </p>
 
-<p align="center"> 👋 Hi, I’m Alejandro Rey (@alreylz on the web). I am a BsC. and MsC. in Computer Science based in Madrid, Spain.
+<p align="center"> 👋 Hi, I’m Alejandro (<a href="https://alejandro-rey.me">@alreylz</a> on the web), interdisciplinar developer and post-doctoral data visualization researcher based in Madrid, Spain.
 </p>
- <p align="center">👀 I’m interested in HCI in Immersive Environments (VR/AR/MR) and most of my work has been on research and development for these technologies and the web.</p>
- <p align="center">🌱
-  I am last year PhD student in Computer Science at uc3m (Madrid), working with Unity and studying the impact of multisensory feedback in Immersive Analytics applications.
-  I was previously working at <a href="https://espaciosoa.com/">Espaciosoa</a> as a Fullstack web developer and have done several solo professional development work regarding web and web-dev during such period. Pretty all over the place, huh? 
+ <p align="center">👀 I’m interested in HCI in <b>Immersive Environments (VR/AR/XR)</b> and most of my professional has focused on research and development for these technologies and their integration with web technologies.</p>
+ <p align="center">📚🌱
+  I hold a PhD in Computer Science at <a href="https://www.uc3m.es/">UC3M</a> (Madrid), and during my period in the University I have been working with Unity for <b>embodied data visualization </b>, specifically exploring the use of multisensory feedback and body involvement in Immersive Analytics applications. 
+
+  During the last bit of my doctoral period, I worked at <a href="https://espaciosoa.com/">Espaciosoa</a> as a Fullstack web developer, and have done several solo professional development work regarding web and mobile-AR development during this period. 
+  I am also the designer and developer of <b>CHIC-Farmlab</b> (a serious game created in the context of the <a href="https://chicproject.eu/">CHIC.eu project</a>). 
  </p>
- <p align="center">💞️ I am looking for job opportunities in development and possibly its intersection with research. More specifically, I am interested on data visualization in both VR and web environments and/or HCI Research on the same topic. </p>
-<p align="center"> 📫 How to reach me <a href="mailto:alreylop@gmail.com">alreylop@gmail.com</a>  (main) </p>
+ <p align="center">💞️ I am open to work opportunities in research and/or development. I am specially interested on data visualization in both virtual and web environments and/or empirical mixed-methods HCI Research on these topics, with an emphasis on AI, sustainable development and visualization for social good. </p>
+<p align="center"> 📫 <b>How to reach me:</b> <br/><a href="mailto:alreylop@gmail.com">alreylop@gmail.com</a>  (main) <br/> or visit my website 🌐<a href="https://alejandro-rey.me"> alejandro-rey.me</a> for further details  </p>
+<p align="center">   </p>
 
 
 
@@ -29,6 +32,22 @@
  <hr/>
 <br/><br>
 <h2 align="center"> 🔍🎓 Latest Research <br><br></h2>
+
+<div align="center" >
+  <!--<img src="./.showcase/other/vrjounal.webp"  width="70px" height="auto" />-->
+  <br/>
+  <h3> Exploring Embodiment and Multisensory
+Codification for Immersive Analytics (2026) <br/> <a href="https://alejandro-rey.me/my_theses/phd/Rey2026_PhD_Thesis.pdf">🎓 See PhD Thesis </a>
+  </h3>
+  <div background="white">
+  <img src="./.showcase/research/Rey2026.png" background="white"  width="500px" max-height="150px" />
+  </div>
+  <p> This thesis work explores two concrete approaches to leveraging embodied interaction in IA systems: <b>navigation</b> (how users explore the immersive visualizations), and <b>multisensory data representation</b> (using multisensory stimuli to represent data in visualizations, also known as “sensifications”). The thesis concludes aggregating findings from the empirical experiments presented and previous work on the two main topics to propose 6 <b>design heuristics for Immersive Analytics</b> system design, and proposing an extended "visualization pipeline" that considers the use of all senses as possible data encoding channels (the <b>sensification pipeline</b>), highlighting existing challenges and suggesting directions for future work.</p>
+
+</div>
+
+
+
 
 <div align="center" >
   <!--<img src="./.showcase/other/vrjounal.webp"  width="70px" height="auto" />-->
