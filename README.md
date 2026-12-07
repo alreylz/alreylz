@@ -37,7 +37,7 @@
   <!--<img src="./.showcase/other/vrjounal.webp"  width="70px" height="auto" />-->
   <br/>
   <h3> Exploring Embodiment and Multisensory
-Codification for Immersive Analytics (2026) <br/> <a href="https://alejandro-rey.me/my_theses/phd/Rey2026_PhD_Thesis.pdf">🎓 See PhD Thesis </a>
+Codification for Immersive Analytics (2026) <br/> <a href="https://hdl.handle.net/10016/51391">🎓 See PhD Thesis </a>
   </h3>
   <div background="white">
   <img src="./.showcase/research/Rey2026.png" background="white"  width="500px" max-height="150px" />
